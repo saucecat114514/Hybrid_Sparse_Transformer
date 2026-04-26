@@ -1,0 +1,11 @@
+gate:
+  enabled: true
+  bias_init: 2.0
+
+sparse:
+  enabled: true
+  global_sparsity: 0.3
+  method: uniform
+  targets:
+    - mlp
+    - attn_output

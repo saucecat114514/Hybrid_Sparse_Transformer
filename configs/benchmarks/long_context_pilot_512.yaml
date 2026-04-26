@@ -1,0 +1,40 @@
+ppl_sweep:
+  context_lengths:
+    - 256
+    - 512
+  eval_batches: 20
+  sink_batches: 10
+
+synthetic:
+  seed: 1337
+  tasks:
+    - name: passkey
+      context_lengths:
+        - 256
+        - 512
+      depths:
+        - 0.1
+        - 0.5
+        - 0.9
+      samples_per_cell: 32
+      answer_length: 4
+    - name: multi_needle
+      context_lengths:
+        - 256
+        - 512
+      depths:
+        - 0.1
+        - 0.5
+        - 0.9
+      samples_per_cell: 32
+      answer_length: 4
+      num_needles: 4
+
+compute:
+  dtype: float16
+  ppl_batch_size_by_length:
+    "256": 2
+    "512": 1
+  synthetic_batch_size_by_length:
+    "256": 16
+    "512": 8

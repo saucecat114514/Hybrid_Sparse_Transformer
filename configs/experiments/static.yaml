@@ -1,0 +1,10 @@
+gate:
+  enabled: false
+
+sparse:
+  enabled: true
+  global_sparsity: 0.4
+  method: erk
+  targets:
+    - mlp
+    - attn_output

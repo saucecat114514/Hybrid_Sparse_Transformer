@@ -1,0 +1,10 @@
+train:
+  output_dir: D:/Paper_work/hybrid_sparse_transformer/runs/local_4060_longctx
+  micro_batch_size: 1
+  gradient_accumulation_steps: 8
+  dtype: float16
+  compile: false
+  num_workers: 0
+  pin_memory: false
+  gradient_checkpointing: true
+  gradient_checkpointing_use_reentrant: false

@@ -1,0 +1,8 @@
+torch>=2.1
+numpy>=1.24
+PyYAML>=6.0
+tqdm>=4.66
+datasets>=2.20
+tiktoken>=0.7
+matplotlib>=3.8
+pytest>=8.0

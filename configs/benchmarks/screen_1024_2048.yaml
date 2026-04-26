@@ -1,0 +1,10 @@
+ppl_sweep:
+  context_lengths:
+    - 1024
+    - 2048
+  eval_batches: 30
+  sink_batches: 10
+
+synthetic:
+  seed: 1337
+  tasks: []

@@ -1,0 +1,8 @@
+ppl_sweep:
+  context_lengths:
+    - 512
+    - 1024
+    - 2048
+    - 4096
+  eval_batches: 30
+  sink_batches: 10

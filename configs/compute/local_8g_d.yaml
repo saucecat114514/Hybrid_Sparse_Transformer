@@ -1,0 +1,8 @@
+train:
+  output_dir: D:/Paper_work/hybrid_sparse_transformer/runs/local_8g
+  micro_batch_size: 4
+  gradient_accumulation_steps: 4
+  dtype: float16
+  compile: false
+  num_workers: 0
+  pin_memory: false

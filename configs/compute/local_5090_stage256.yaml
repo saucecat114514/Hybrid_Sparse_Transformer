@@ -1,0 +1,10 @@
+train:
+  output_dir: E:/Network_Sparsity/paper_rerun_5090_full_20260404/runs/default_stage256
+  micro_batch_size: 16
+  gradient_accumulation_steps: 1
+  dtype: bfloat16
+  compile: false
+  num_workers: 0
+  pin_memory: true
+  gradient_checkpointing: false
+  gradient_checkpointing_use_reentrant: false

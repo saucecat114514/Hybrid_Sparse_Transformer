@@ -1,0 +1,12 @@
+compute:
+  dtype: bfloat16
+  ppl_batch_size_by_length:
+    "256": 32
+    "512": 16
+    "1024": 8
+    "2048": 4
+  synthetic_batch_size_by_length:
+    "256": 16
+    "512": 8
+    "1024": 4
+    "2048": 2

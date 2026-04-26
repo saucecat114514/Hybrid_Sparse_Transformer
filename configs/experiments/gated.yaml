@@ -1,0 +1,7 @@
+gate:
+  enabled: true
+  bias_init: 2.0
+
+sparse:
+  enabled: false
+  global_sparsity: 0.0

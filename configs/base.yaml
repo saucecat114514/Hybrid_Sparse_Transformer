@@ -1,0 +1,70 @@
+model:
+  vocab_size: 50304
+  block_size: 512
+  n_layer: 8
+  n_head: 6
+  n_embd: 384
+  mlp_ratio: 4.0
+  dropout: 0.1
+  bias: true
+  tie_embeddings: false
+  init_std: 0.02
+
+gate:
+  enabled: false
+  bias_init: 2.0
+  eps: 1.0e-6
+
+sparse:
+  enabled: false
+  global_sparsity: 0.0
+  method: erk
+  targets:
+    - mlp
+    - attn_output
+  min_density: 0.1
+  erk_power_scale: 1.0
+  exact: true
+  seed: 1337
+  target_overrides: {}
+
+data:
+  dataset_name: roneneldan/TinyStories
+  dataset_config_name: null
+  text_column: text
+  cache_dir: D:/Paper_work/hybrid_sparse_transformer/data/tinystories
+  tokenizer_name: gpt2
+  num_proc: 1
+  overwrite_cache: false
+  add_eot_token: true
+  val_split_pct: 0.01
+
+train:
+  seed: 1337
+  output_dir: runs/default
+  max_steps: 2000
+  warmup_steps: 100
+  eval_interval: 200
+  eval_batches: 20
+  log_interval: 10
+  save_interval: 500
+  learning_rate: 0.0003
+  min_lr: 0.00003
+  weight_decay: 0.1
+  beta1: 0.9
+  beta2: 0.95
+  grad_clip: 1.0
+  micro_batch_size: 8
+  gradient_accumulation_steps: 8
+  num_workers: 0
+  pin_memory: true
+  dtype: float16
+  compile: false
+  resume_from: null
+  device: auto
+
+logging:
+  jsonl_name: metrics.jsonl
+  csv_name: metrics.csv
+  checkpoint_name: latest.pt
+  mask_metadata_name: mask_metadata.json

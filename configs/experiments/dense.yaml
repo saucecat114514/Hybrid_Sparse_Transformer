@@ -1,0 +1,6 @@
+gate:
+  enabled: false
+
+sparse:
+  enabled: false
+  global_sparsity: 0.0

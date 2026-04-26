@@ -1,0 +1,10 @@
+train:
+  output_dir: /root/autodl-tmp/hybrid_sparse_runs/default
+  micro_batch_size: 8
+  gradient_accumulation_steps: 1
+  dtype: bfloat16
+  compile: true
+  num_workers: 0
+  pin_memory: true
+  gradient_checkpointing: false
+  gradient_checkpointing_use_reentrant: false

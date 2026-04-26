@@ -1,0 +1,9 @@
+train:
+  output_dir: /content/drive/MyDrive/hybrid_sparse_runs/colab_t4
+  micro_batch_size: 4
+  gradient_accumulation_steps: 16
+  dtype: float16
+  compile: false
+  num_workers: 1
+  pin_memory: true
+  save_interval: 300

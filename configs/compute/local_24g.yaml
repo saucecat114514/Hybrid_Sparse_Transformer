@@ -1,0 +1,8 @@
+train:
+  output_dir: runs/local_24g
+  micro_batch_size: 16
+  gradient_accumulation_steps: 8
+  dtype: bfloat16
+  compile: false
+  num_workers: 2
+  pin_memory: true
